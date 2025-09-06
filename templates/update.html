@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Student</title>
+</head>
+<body>
+    <h2>✏️ Update Student</h2>
+    <form method="POST">
+        Roll No: {{ student[0] }}<br><br>
+        Name: {{ student[1] }}<br><br>
+        Marks: <input type="text" name="marks" value="{{ student[2] }}"><br><br>
+        <button type="submit">Update</button>
+    </form>
+    <a href="/">⬅ Back</a>
+</body>
+</html>
+
